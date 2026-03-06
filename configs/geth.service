@@ -1,0 +1,11 @@
+[Unit]
+Description=Geth Execution Client (Mainnet)
+After=network.target
+
+[Service]
+User=nodeadmin
+ExecStart=/usr/bin/geth --mainnet --datadir /mnt/warehouse/ethereum/execution --cache 2048 --http --authrpc.jwtsecret /mnt/warehouse/ethereum/execution/jwt.hex
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
