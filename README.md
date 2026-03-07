@@ -11,3 +11,26 @@ A high-performance, hardened Ethereum node deployment (Geth/Lighthouse) optimize
 - **State Management:** Handled 280M+ account sync with optimized I/O scheduling.
 - **Resource Contention:** Managed concurrent ETH/ALGO disk pressure via kernel tuning (swappiness=10).
 - **Security:** Verified against CVE-2026-22862.
+
+=== ETHEREUM NODE COCKPIT (MARCH 2026) ===
+TIME: Sat  7 Mar 00:04:54 GMT 2026
+-------------------------------------------
+ENGINE (GETH) STATUS:
+  {
+  Accounts: 263210710,
+  Heal: 0,
+  Progress: "94%"
+  }
+-------------------------------------------
+PILOT (LIGHTHOUSE) STATUS:
+  Connected Peers: 1
+  Target Peers:    200
+-------------------------------------------
+SYSTEM HEALTH:
+  RAM Usage: 15459MB / 32GB
+  NVMe Temp: 50
+Comp.
+Comp.
+Sensor°C
+-------------------------------------------
+
